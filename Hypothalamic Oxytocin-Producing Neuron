@@ -16,11 +16,8 @@
 
 ## Database Findings
 * **OmniPath**: Confirms *OXT* as an intercellular ligand and *OXTR* as its cognate receptor.
-* **STRING**: Generated a 10-protein network centered on *OXTR* ($GNAQ$, $PLCB1$, $PRKCA$, $CALM1$), enriched for calcium signaling and smooth muscle contraction pathways.
+* **STRING**: Generated a 10-protein network centered on *OXTR* (GNAQ, PLCB1, PRKCA, CALM1), enriched for calcium signaling and smooth muscle contraction pathways.
 * **IntAct**: Validated direct physical binding between the oxytocin ligand and the *OXTR* receptor through curated biochemical assays.
-
-## Final Model & Synthesis
-The model demonstrates neuroendocrine signaling from hypothalamic neurons to uterine myometrial cells, driving intracellular calcium mobilization and smooth muscle contraction. *(See figures/ folder for network and model diagrams).*
 
 ## References and Database Links
 * Human Protein Atlas: https://www.proteinatlas.org/
