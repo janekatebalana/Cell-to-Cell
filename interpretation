@@ -1,0 +1,14 @@
+Part 3: Final Model Interpretation 
+
+The cell-to-cell communication pathway investigated originates in the 
+hypothalamic oxytocin-producing neuron, which synthesizes and secretes the peptide hormone oxytocin 
+(OXT) via neuroendocrine mechanisms. Acting primarily through an endocrine route, oxytocin travels 
+through the bloodstream to bind the oxytocin receptor (OXTR) expressed on the surface of uterine myometrial 
+smooth muscle cells.Database integration via OmniPath confirms the ligand-receptor pairing, while STRING 
+network analysis highlights downstream coupling via GNAQ and phospholipase C pathways (PLCB1, PRKCA), 
+indicating active intracellular calcium signaling. Furthermore, IntAct molecular interaction records 
+validate the direct binding affinity between the peptide ligand and the OXTR target. Upon receptor activation, 
+intracellular calcium concentrations increase within the receiver cell, triggering myosin light-chain 
+phosphorylation and resulting in coordinated myometrial contraction—a vital physiological response during
+parturition. This multi-database reconstruction successfully connects neuroendocrine signaling from the central 
+nervous system to a distinct peripheral cellular response.   
