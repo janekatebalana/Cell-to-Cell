@@ -1,0 +1,59 @@
+## Part 2: Answers to Laboratory Report Questions 
+
+1. What sender cell did you choose, and in what tissue or biological context does it act?
+The selected sender cell is the hypothalamic oxytocin-producing neuron, 
+located primarily within the paraventricular nucleus (PVN) and supraoptic nucleus (SON) 
+of the hypothalamus in the human brain. These specialized neurosecretory neurons act within the biological 
+contexts of neuroendocrine homeostasis, reproductive physiology (specifically uterine smooth muscle 
+contraction during labor and milk ejection during lactation), and social bonding regulation.   
+
+2. What signaling molecule did you identify, and what evidence supports its production or presentation 
+by the sender cell?
+The identified signaling molecule is oxytocin (encoded by the OXT gene; UniProt: P01178). 
+Strong biological evidence supports its production: hypothalamic magnocellular neurosecretory 
+neurons transcribe the OXT gene, process the resulting preprohormone into mature oxytocin and 
+neurophysin I, and package it into dense-core vesicles that are transported down axons to the posterior 
+pituitary gland for systemic release into the bloodstream, as well as released via dendrites within the 
+central nervous system.   
+
+3. What receptor receives the signal, and which receiver cell did you select?
+Receptor: The oxytocin receptor (OXTR gene; UniProt: P30559), which belongs to the class A G-protein coupled 
+receptor (GPCR) family.Receiver Cell: The myometrial smooth muscle cell of the uterus (during late gestation) 
+or mammary gland myoepithelial cells. These cells strongly express OXTR to mediate tissue contraction in 
+response to circulating oxytocin.
+
+4. What type of cell-to-cell signaling is represented: paracrine, endocrine, 
+autocrine, or contact-dependent?
+The primary physiological mechanism represented is endocrine signaling 
+(since the oxytocin peptide is secreted by neuroendocrine nerve terminals into the hypophyseal blood capillaries 
+of the posterior pituitary to travel systemically to distant target organs like the uterus). 
+However, paracrine/neurocrine signaling also occurs locally within central neural circuits.   
+
+5. Which proteins in your STRING network appear most relevant to the receptor-associated response? Explain briefly.
+In the OXTR-centered STRING network, key relevant proteins include GNAQ (the G-protein alpha subunit coupling 
+the receptor to downstream cascades), PLCB1 (Phospholipase C beta 1, which generates second messengers), PRKCA
+(Protein Kinase C alpha), and CALM1 (Calmodulin). These components form the classic G_q-coupled 
+signaling pathway that links receptor binding to intracellular calcium mobilization.   
+
+6. What enriched pathway or biological process is consistent with your proposed mechanism?
+Enriched functional terms and pathways associated with this network include "G-protein coupled receptor 
+signaling pathway", "calcium signaling pathway", and "smooth muscle contraction". These pathways directly align 
+with the physiological role of oxytocin-induced myometrial activation.   
+
+7. What did IntAct show for the molecular interaction you examined? What type of evidence was reported?
+IntAct records for the ligand-receptor pair demonstrate physical molecular interaction 
+(e.g., binding experiments between oxytocin and the oxytocin receptor OXTR). The reported evidence includes curated biochemical assays (such as radioligand binding and co-immunoprecipitation assays) documenting direct molecular binding between the peptide ligand and its target GPCR.   8. Which parts of your final model are strongly supported, and which parts remain an inference?Strongly Supported: The synthesis of oxytocin by hypothalamic neurons, its release into circulation, the molecular identity of the oxytocin receptor (OXTR), and the immediate $G_q$-coupled second messenger pathways identified in databases.Inference: The exact temporal dynamics of receptor occupancy at peripheral target tissues in vivo and downstream cytoskeletal reorganization events leading to macroscopic tissue contraction under specific clinical states.   9. What cellular response is expected in the receiver cell, and why?The expected cellular response in a uterine myometrial cell is contraction. Binding of oxytocin to OXTR activates G_{alpha q/11}, stimulating phospholipase C to increase intracellular inositol trisphosphate and intracellular 
+levels. This surge in free calcium activates myosin light-chain kinase, driving smooth muscle cell shortening.   
+
+8. Which parts of your final model are strongly supported, and which parts remain an inference?
+Strongly Supported: The synthesis of oxytocin by hypothalamic neurons, its release into circulation, 
+the molecular identity of the oxytocin receptor (OXTR), and the immediate G_q-coupled second messenger 
+pathways identified in databases.
+Inference: The exact temporal dynamics of receptor occupancy at peripheral 
+target tissues in vivo and downstream cytoskeletal reorganization events leading to macroscopic tissue 
+contraction under specific clinical states.  
+
+9. What cellular response is expected in the receiver cell, and why?
+The expected cellular response in a uterine myometrial cell is contraction. Binding of oxytocin to OXTR 
+activates G_{alpha q/11}, stimulating phospholipase C to increase intracellular inositol trisphosphate 
+and intracellular levels. This surge in free calcium activates myosin light-chain kinase, driving smooth muscle cell shortening.   
